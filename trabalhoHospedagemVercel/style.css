@@ -1,0 +1,115 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html {
+    scroll-behavior: smooth;
+}
+body{
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+.botaoTopo{
+    display: flex;
+    bottom: 20px;
+    right: 20px;
+    position: fixed;
+}
+header{
+    background-image: url(img/funilaria\ e\ pintura\.jpg);
+    display: flex; 
+    height: 38pc;
+    font-size: 35px;    
+}
+header h3{
+    align-self: flex-end;
+    color: white;
+    float: right;
+    margin: 5px;
+}
+h1 {
+    color: white;
+    margin: 10px;
+}
+h2 {
+    font-size: 18px;
+    display: flex;
+    align-items: baseline;
+}
+h5 {
+    font-weight: lighter;
+    margin: 20px;
+}
+nav{
+    background-image: linear-gradient(to right, red, purple);
+    display: flex;
+    width: 50%;
+    flex-direction: row;
+    margin: 20px auto;
+    margin-bottom: 10%;
+    gap: 10%;
+    justify-content: center;
+    border-radius: 30px;
+}
+nav a{
+    transition: all 0.5s ease;
+}
+nav a:hover{
+    transform: scale(1.2) rotate(5deg);
+    
+}
+.borda {
+    background: linear-gradient(to right, red, purple);
+    padding: 1px;
+} 
+.comentarios {
+    background-color: rgba(255, 255, 255, 0.8);
+    margin: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    justify-content: center;
+    align-content: center;
+     box-shadow: 15px 20px 20px rgba(0, 0, 0, 0.5);
+}
+.sobre, .servicos, .contatos{ 
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px;
+    position: relative;
+}
+.sobre h1, .servicos h1, .contatos h1 {
+    margin: 20px;
+    background: linear-gradient(to right, red, purple);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+.comentarios p {
+    margin: 20px;
+}
+.redes{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin: 10px;
+    margin-left: 20px;
+}
+.redes a{
+    border-radius: 20%;
+    background-color: rgba(128, 128, 128, 0.1);
+    transition: all 0.3s ease;
+}
+.redes a:hover{
+    background-color: rgba(128, 128, 128, 0.5);
+    transform: scale(1.3);
+}
+.infos{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin: 20px; 
+}

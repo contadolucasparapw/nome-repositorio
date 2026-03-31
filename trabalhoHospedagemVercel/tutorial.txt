@@ -1,0 +1,10 @@
+1 - faça login da sua conta GitHub
+2 - crie um repositório com a pasta que você vai hospedar
+3 - faça login no vercel
+4 - clique em "add new..." depois clique em "Project"
+5 - especifique o caminho da sua pasta (e mujda o que você quiser)
+6 - clique em "deploy" e aproveite seu premio
+
+boa sorte <3
+
+nome da minha conta(confidencial): contadolucasparapw
